@@ -45,7 +45,7 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-  "transpiler-mate-api>=1.0.0",
+  "transpiler-mate-api>=1.1.0",
   "loguru==0.7.3"
 ]
 
@@ -125,7 +125,7 @@ exclude_lines = [
 [tool.hatch.envs.test]
 skip-install = false
 dependencies = [
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
   "pytest-cov>=7.1.0,<8",
 ]
 
@@ -159,10 +159,10 @@ xfail_strict = true
 [tool.hatch.envs.dev]
 skip-install = false
 dependencies = [
-  "mypy>=2.3.0",
-  "ruff>=0.16.0",
+  "mypy>=2.4.1",
+  "ruff>=0.17.3",
   "bandit>=1.9.4",
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
 ]
 
 # ---------------------------------------------------------------------------
@@ -313,6 +313,6 @@ check = [
 # Preserve editable-install test extras and uv's local wheel resolution.
 [project.optional-dependencies]
 test = [
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
   "pytest-cov>=7.1.0,<8"
 ]
